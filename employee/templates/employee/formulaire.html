@@ -1,0 +1,13 @@
+{% extends "employee/base.html" %}
+
+{% block content %}
+<form action="" method="post" class="space-y-4">
+    {% csrf_token %}
+    {{form.nom}}
+    {{form.email}}
+    {{form.poste}}
+    {{form.salaire}}
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+{% endblock %}
